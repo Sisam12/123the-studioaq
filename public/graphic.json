@@ -1,0 +1,264 @@
+{
+  "headline": "Graphic Design",
+  "sections": [
+    {
+      "id": "s201",
+      "name": "Branding & Identity",
+      "description": "Establish a strong brand presence with custom logo design, comprehensive brand guidelines, and cohesive visual identity creation.",
+      "thumbnail": "/imgs/graphic-design/branding-thumb.jpg",
+      "url": "/graphic-design/branding-identity",
+      "type": "section"
+    },
+    {
+      "id": "s202",
+      "name": "Digital Design",
+      "description": "Engage your audience with eye-catching social media designs, animated Instagram Reels graphics, and effective digital ad designs.",
+      "thumbnail": "/imgs/graphic-design/digital-thumb.jpg",
+      "url": "/graphic-design/digital-design",
+      "type": "section"
+    },
+    {
+      "id": "s203",
+      "name": "Print Design",
+      "description": "Make a lasting impression with professional indoor and outdoor print designs, from brochures to billboards, and appealing packaging designs.",
+      "thumbnail": "/imgs/graphic-design/print-thumb.jpg",
+      "url": "/graphic-design/print-design",
+      "type": "section"
+    }
+  ],
+  "projects": [
+    
+    {
+      "id": "2003",
+      "name": "Branding & Identity",
+      "thumbnail": "/imgs/graphic-design/Branding/Branding-&-Identity/1.jpg",
+      "section": "Branding & Identity",
+      "date": "2025-03-04",
+      "description": "Comprehensive brand identity solutions showcasing logo designs, visual elements, and brand guidelines for various clients.",
+      "path": "/imgs/graphic-design/Branding/Branding-&-Identity",
+      "type": "project",
+      "images-count": 29
+    },
+    {
+      "id": "2004",
+      "name": "Barbera Men Spa",
+      "thumbnail": "/imgs/graphic-design/Digital-Design/Barbera-Men-Spa/1.jpg",
+      "section": "Digital Design",
+      "date": "2025-03-04",
+      "description": "Digital design assets created for Barbera Men Spa, featuring modern aesthetics and luxury spa branding elements.",
+      "path": "/imgs/graphic-design/Digital-Design/Barbera-Men-Spa",
+      "type": "project",
+      "images-count": 4
+    },
+    {
+      "id": "2005",
+      "name": "Copycat Instagram Posts",
+      "thumbnail": "/imgs/graphic-design/Digital-Design/Copycat-Instagram-Posts/1.jpg",
+      "section": "Digital Design",
+      "date": "2025-03-04",
+      "description": "Engaging social media content designed for Copycat's Instagram presence, highlighting products and brand messaging.",
+      "path": "/imgs/graphic-design/Digital-Design/Copycat-Instagram-Posts",
+      "type": "project",
+      "images-count": 6
+    },
+    {
+      "id": "2006",
+      "name": "My Destination",
+      "thumbnail": "/imgs/graphic-design/Digital-Design/My-destination/1.jpg",
+      "section": "Digital Design",
+      "date": "2025-03-04",
+      "description": "Digital design work for My Destination travel platform, featuring vibrant visuals and engaging travel content.",
+      "path": "/imgs/graphic-design/Digital-Design/My-destination",
+      "type": "project",
+      "images-count": 5
+    },
+    {
+      "id": "2007",
+      "name": "Ottoman Coffee",
+      "thumbnail": "/imgs/graphic-design/Digital-Design/Ottoman-Coffee/1.jpg",
+      "section": "Digital Design",
+      "date": "2025-03-04",
+      "description": "Digital assets for Ottoman Coffee, showcasing rich cultural heritage and premium coffee offerings.",
+      "path": "/imgs/graphic-design/Digital-Design/Ottoman-Coffee",
+      "type": "project",
+      "images-count": 6
+    },
+    {
+      "id": "2008",
+      "name": "The Diet Centre Instagram Posts",
+      "thumbnail": "/imgs/graphic-design/Digital-Design/The-Diet-Centre-insta-posts/1.jpg",
+      "section": "Digital Design",
+      "date": "2025-03-04",
+      "description": "Social media content designed for The Diet Centre, promoting healthy eating and lifestyle choices.",
+      "path": "/imgs/graphic-design/Digital-Design/The-Diet-Centre-insta-posts",
+      "type": "project",
+      "images-count": 4
+    },
+    {
+      "id": "2009",
+      "name": "The H Spa",
+      "thumbnail": "/imgs/graphic-design/Digital-Design/The-H-Spa/1.jpg",
+      "section": "Digital Design",
+      "date": "2025-03-04",
+      "description": "Digital design work for The H Spa, featuring elegant visuals that convey relaxation and luxury wellness.",
+      "path": "/imgs/graphic-design/Digital-Design/The-H-Spa",
+      "type": "project",
+      "images-count": 4
+    },
+    {
+      "id": "2010",
+      "name": "The One Gym Instagram Posts",
+      "thumbnail": "/imgs/graphic-design/Digital-Design/The-One-Gym-Instagram-posts/1.jpg",
+      "section": "Digital Design",
+      "date": "2025-03-04",
+      "description": "Dynamic social media content for The One Gym, motivating fitness enthusiasts and showcasing gym facilities.",
+      "path": "/imgs/graphic-design/Digital-Design/The-One-Gym-Instagram-posts",
+      "type": "project",
+      "images-count": 8
+    },
+    {
+      "id": "2011",
+      "name": "Bank Muscat",
+      "thumbnail": "/imgs/graphic-design/Print-Design/Bank-Muscat/1.jpg",
+      "section": "Print Design",
+      "date": "2025-03-04",
+      "description": "Print design materials created for Bank Muscat, featuring professional financial branding and communication materials.",
+      "path": "/imgs/graphic-design/Print-Design/Bank-Muscat",
+      "type": "project",
+      "images-count": 3
+    },
+    {
+      "id": "2012",
+      "name": "Barbera Spa Menu",
+      "thumbnail": "/imgs/graphic-design/Print-Design/Barbera-Spa-Menu/1.jpg",
+      "section": "Print Design",
+      "date": "2025-03-04",
+      "description": "Elegantly designed spa menu for Barbera Spa, showcasing services and treatments with sophisticated visual elements.",
+      "path": "/imgs/graphic-design/Print-Design/Barbera-Spa-Menu",
+      "type": "project",
+      "images-count": 3
+    },
+    {
+      "id": "2013",
+      "name": "Huawei",
+      "thumbnail": "/imgs/graphic-design/Print-Design/Huawei/1.jpg",
+      "section": "Print Design",
+      "date": "2025-03-04",
+      "description": "Print design collateral for Huawei, featuring tech-forward visuals and product-focused marketing materials.",
+      "path": "/imgs/graphic-design/Print-Design/Huawei",
+      "type": "project",
+      "images-count": 12
+    },
+    {
+      "id": "2014",
+      "name": "Kloud Studios Company Profile",
+      "thumbnail": "/imgs/graphic-design/Print-Design/Kloud-studios-Company-profile/1.jpg",
+      "section": "Print Design",
+      "date": "2025-03-04",
+      "description": "Corporate profile design for Kloud Studios, presenting company information with modern and professional aesthetics.",
+      "path": "/imgs/graphic-design/Print-Design/Kloud-studios-Company-profile",
+      "type": "project",
+      "images-count": 3
+    },
+    {
+      "id": "2015",
+      "name": "MAF Muscat Oman",
+      "thumbnail": "/imgs/graphic-design/Print-Design/MAF-Muscat-Oman/1.jpg",
+      "section": "Print Design",
+      "date": "2025-03-04",
+      "description": "Print design materials for MAF Muscat Oman, featuring retail and entertainment promotional content.",
+      "path": "/imgs/graphic-design/Print-Design/MAF-Muscat-Oman",
+      "type": "project",
+      "images-count": 11
+    },
+    {
+      "id": "2016",
+      "name": "Omantel Branding for Mall of Oman Branch Opening",
+      "thumbnail": "/imgs/graphic-design/Print-Design/Omantel-Branding-for-Mall-of-Oman-branch-Opening/1.jpg",
+      "section": "Print Design",
+      "date": "2025-03-04",
+      "description": "Event branding and promotional materials for Omantel's new branch opening at Mall of Oman.",
+      "path": "/imgs/graphic-design/Print-Design/Omantel-Branding-for-Mall-of-Oman-branch-Opening",
+      "type": "project",
+      "images-count": 8
+    },
+    {
+      "id": "2017",
+      "name": "Omantel Champions E-Gaming Tournament",
+      "thumbnail": "/imgs/graphic-design/Print-Design/Omantel-Champions-e-Gaming-tournament/1.jpg",
+      "section": "Print Design",
+      "date": "2025-03-04",
+      "description": "Dynamic print materials for Omantel's e-gaming tournament, featuring energetic gaming-inspired design elements.",
+      "path": "/imgs/graphic-design/Print-Design/Omantel-Champions-e-Gaming-tournament",
+      "type": "project",
+      "images-count": 15
+    },
+    {
+      "id": "2018",
+      "name": "Omantel FIFA22 Gaming Event",
+      "thumbnail": "/imgs/graphic-design/Print-Design/Omantel-Fifa22-Gaming-event/1.jpg",
+      "section": "Print Design",
+      "date": "2025-03-04",
+      "description": "Print design collateral for Omantel's FIFA22 gaming event, showcasing sports gaming excitement and competition.",
+      "path": "/imgs/graphic-design/Print-Design/Omantel-Fifa22-Gaming-event",
+      "type": "project",
+      "images-count": 8
+    },
+    {
+      "id": "2019",
+      "name": "Omantel Innovation Lab Opening",
+      "thumbnail": "/imgs/graphic-design/Print-Design/Omantel-Innovation-Lab-Opening/1.jpg",
+      "section": "Print Design",
+      "date": "2025-03-04",
+      "description": "Print materials for Omantel's Innovation Lab opening, featuring tech-forward and futuristic design elements.",
+      "path": "/imgs/graphic-design/Print-Design/Omantel-Innovation-Lab-Opening",
+      "type": "project",
+      "images-count": 11
+    },
+    {
+      "id": "2020",
+      "name": "Omantel T-shirt",
+      "thumbnail": "/imgs/graphic-design/Print-Design/Omantel-Tshirt/1.jpg",
+      "section": "Print Design",
+      "date": "2025-03-04",
+      "description": "T-shirt designs for Omantel, featuring branded apparel with creative and wearable graphic elements.",
+      "path": "/imgs/graphic-design/Print-Design/Omantel-Tshirt",
+      "type": "project",
+      "images-count": 4
+    },
+    {
+      "id": "2021",
+      "name": "Ooredoo Visitor Pack SIM",
+      "thumbnail": "/imgs/graphic-design/Print-Design/Ooredoo-Visitor-pack-Sim/1.jpg",
+      "section": "Print Design",
+      "date": "2025-03-04",
+      "description": "Packaging and promotional materials for Ooredoo's visitor SIM pack, designed for tourists and temporary users.",
+      "path": "/imgs/graphic-design/Print-Design/Ooredoo-Visitor-pack-Sim",
+      "type": "project",
+      "images-count": 9
+    },
+    {
+      "id": "2022",
+      "name": "Ooredoo Wall Branding",
+      "thumbnail": "/imgs/graphic-design/Print-Design/Ooredoo-Wall-branding/1.jpg",
+      "section": "Print Design",
+      "date": "2025-03-04",
+      "description": "Large-format wall branding design for Ooredoo, creating impactful visual presence in retail and corporate spaces.",
+      "path": "/imgs/graphic-design/Print-Design/Ooredoo-Wall-branding",
+      "type": "project",
+      "images-count": 1
+    },
+    {
+      "id": "2023",
+      "name": "The Diet Centre Menu",
+      "thumbnail": "/imgs/graphic-design/Print-Design/The-diet-centre-Menu/1.jpg",
+      "section": "Print Design",
+      "date": "2025-03-04",
+      "description": "Menu design for The Diet Centre, showcasing healthy food options with clean and appetizing visual presentation.",
+      "path": "/imgs/graphic-design/Print-Design/The-diet-centre-Menu",
+      "type": "project",
+      "images-count": 4
+    }
+  ]
+}
+

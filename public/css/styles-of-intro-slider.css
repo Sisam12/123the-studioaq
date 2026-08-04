@@ -1,0 +1,195 @@
+/* Intro Slider Section Styles */
+.intro-slider {
+    width: 940px;
+    margin: 20px auto 40px;
+    margin-top: 0;
+    padding: 0;
+}
+
+.slider-container {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    aspect-ratio: 16 / 9;
+    background-color: var(--color-accent);
+    border: 1px solid var(--color-accent);
+
+}
+
+.slider {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 2s ease-in-out;
+    object-fit: cover;
+}
+
+.slide.active {
+    opacity: 1;
+}
+
+.intro-text {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    z-index: 10;
+    text-align: left;
+    max-width: 60%;
+    display: flex;
+    align-items: center;
+}
+
+.intro-text::before {
+    content: '';
+    width: 5px;
+    height: 105px;
+    background-color: var(--color-accent);
+    margin-right: 20px;
+}
+
+.intro-text-content {
+    background-color: rgba(0, 0, 0, 0.4);
+    padding: 15px 20px;
+    border-radius: 0 10px 10px 0;
+}
+
+.intro-text h2 {
+    font-family: var(--font-family-main);
+    font-size: var(--font-size-title);
+    color: white;
+    margin: 0 0 5px 0;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+    transform: translateX(-20px);
+    opacity: 0;
+    animation: slideIn 0.5s forwards;
+    letter-spacing: 1px;
+}
+
+.intro-text p {
+    font-family: var(--font-family-main);
+    font-size: 18px;
+    color: white;
+    margin: 0;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+    transform: translateX(-20px);
+    opacity: 0;
+    animation: slideIn 0.5s 0.2s forwards;
+    letter-spacing: 0.5px;
+}
+
+.intro-text .highlight {
+    color: var(--color-accent);
+}
+
+@keyframes slideIn {
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* Responsive styles */
+@media (max-width: 1000px) {
+    .intro-slider {
+        width: 100%;
+        max-width: 940px;
+        padding: 0 20px; /* Added padding on both sides */
+    }
+
+    .slider-container {
+        width: 95%; /* Ensure the container takes full width within the padding */
+    }
+    .intro-text::before {
+        height: 105px;
+    }
+}
+
+
+
+@media (max-width: 951px) and (min-width: 830px) {
+    .intro-text {
+        max-width: 70%;
+    }
+
+}
+@media (max-width: 830px) {
+    .intro-text {
+        max-width: 70%;
+    }
+    
+    .intro-text h2 {
+        font-size: calc(var(--font-size-title) * 0.8);
+    }
+    
+    .intro-text p {
+        font-size: calc(18px * 0.8);
+    }
+    .intro-text::before {
+        height: 83px;
+    }
+}
+@media (max-width: 685px) {
+
+    .intro-text::before {
+        height: 91px;
+    }
+    .intro-text h2 {
+        font-size: calc(var(--font-size-title) * 0.7);
+    }
+    
+    .intro-text p {
+        font-size: calc(18px * 0.7);
+    }
+}
+@media (max-width: 545px) {
+
+    .intro-text::before {
+        height: 91px;
+    }
+    .intro-text h2 {
+        font-size: calc(var(--font-size-title) * 0.6);
+    }
+    
+    .intro-text p {
+        font-size: calc(18px * 0.6);
+    }
+}
+
+@media (max-width: 480px) {
+    .intro-slider {
+        padding: 0 10px; /* Reduced padding for very small screens */
+    }
+
+    .intro-text::before {
+        height: 45px;
+        margin-right: 8px;
+
+    }
+    .intro-text h2 {
+        font-size: calc(var(--font-size-title) * 0.5);
+    }
+    
+    .intro-text p {
+        display: none;
+        font-size: calc(18px * 0.5);
+    }
+
+
+    .intro-text-content {
+        padding: 8px 8px;
+    }
+    
+
+}

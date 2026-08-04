@@ -1,0 +1,49 @@
+{
+  "headline": "Photography",
+  "sections": [
+    {
+      "id": "s301",
+      "name": "Photography",
+      "description": "Capture the essence of individuals through stunning Photography photography.",
+      "thumbnail": "/imgs/photography/Photography-thumb.jpg",
+      "url": "/photography/Photography",
+      "type": "section"
+    }
+  ],
+  "projects": [
+   
+    {
+      "id": "2000",
+      "name": "Copycat Accessories Shop",
+      "thumbnail": "/imgs/photography/Copycat-Accessories-Shop/1.jpg",
+      "section": "Photography",
+      "date": "2025-03-04", 
+      "description": "A visual showcase of the Copycat Accessories Shop, highlighting product displays and store aesthetics.",
+      "path": "/imgs/photography/Copycat-Accessories-Shop",
+      "type": "project",
+      "images-count": 10
+    },
+    {
+      "id": "2001",
+      "name": "Demor Sweetshop",
+      "thumbnail": "/imgs/photography/Demor-Sweetshop/1.jpg",
+      "section": "Photography",
+      "date": "2025-03-04", 
+      "description": "Delectable imagery capturing the colorful and appetizing displays of Demor Sweetshop.",
+      "path": "/imgs/photography/Demor-Sweetshop",
+      "type": "project",
+      "images-count": 10
+    },
+    {
+      "id": "2002",
+      "name": "The Diet Centre Restaurant",
+      "thumbnail": "/imgs/photography/The-Diet-Centre-Restuarant/1.jpg",
+      "section": "Photography",
+      "date": "2025-03-04",
+      "description": "A photographic journey through The Diet Centre Restaurant, showcasing healthy cuisine and inviting ambiance.",
+      "path": "/imgs/photography/The-Diet-Centre-Restuarant",
+      "type": "project",
+      "images-count": 10
+    }
+  ]
+}
